@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>About Me</title>
+        <title>About Me - Emmanuela Oceania</title>
         <link rel="stylesheet" href="style.css">
-        </meta>
     </head>
 
     <body>
 
-        <header>
+        <header id="home">
             <h1>Welcome To My Website!</h1>
             <p>Get to know me better through this little website.</p>
         </header>
@@ -19,102 +18,172 @@
             <a href="#home">Home</a>
             <a href="#about">About Me</a>
             <a href="#hobbies">Hobbies</a>
-            <a href="#gallery">Gallery Kegiatan</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#schedule">Schedule</a>
             <a href="#contact">Contact</a>
         </nav>
 
-        <section id="home">
-            <h2>About Me</h2>
+        <main>
 
-            <div class="kartu-profile">
-                <img src="ocean.jpg" alt=" My Profile Photo">
+            <section id="about">
+                <h2>About Me</h2>
 
-                <div>
-                    <h3>Hello! I'm Emmanuela Oceania</h3>
-                    <p>
-                        Hi! My name is Emmanuela Oceania. I am a student in grade 9. I enjoy learning new thinnngs, explorig my interests, and spending time with my friends.
-                    </p>
+                <div class="kartu-profil">
+                    <img src="ocean.jpg" alt="My profile photo">
+
+                    <div>
+                        <h3>Hello! I'm Emmanuela Oceania</h3>
+                        <p>
+                            Hi! My name is Emmanuela Oceania. I am a student in grade 9.
+                            I enjoy learning new things, exploring my interests, and spending
+                            time with my friends.
+                        </p>
+
+                        <ul class="info">
+                            <li><b>Grade:</b> 9</li>
+                            <li><b>Favorite things:</b> music, books, and dancing</li>
+                        </ul>
+                    </div>
                 </div>
-            </div> 
-        </section>
-        
-        <section id="hobbies">
-            <h2>My Hobbies</h2>
+            </section>
 
-            <div class="kisi-hobi">
-                <div class="kartu">
-                    <h3>Listening to Music</h3>
-                    <p>I enjoy listening to my favorite songs.</p>
+            <section id="hobbies">
+                <h2>My Hobbies</h2>
+
+                <div class="kisi-hobi">
+                    <div class="kartu">
+                        <div class="ikon">🎧</div>
+                        <h3>Listening to Music</h3>
+                        <p>I enjoy listening to my favorite songs.</p>
+                    </div>
+
+                    <div class="kartu">
+                        <div class="ikon">🎤</div>
+                        <h3>Singing</h3>
+                        <p>I love singing my favorite songs.</p>
+                    </div>
+
+                    <div class="kartu">
+                        <div class="ikon">📚</div>
+                        <h3>Reading</h3>
+                        <p>I like reading books because they are so interesting to me.</p>
+                    </div>
+
+                    <div class="kartu">
+                        <div class="ikon">💃</div>
+                        <h3>Dancing</h3>
+                        <p>I love dancing because I can express myself through movement.</p>
+                    </div>
                 </div>
+            </section>
 
-                <div class="kartu">
-                    <h3>Singing</h3>
-                    <p> I love singing my favorite songs.</p>
-                </div>
+            <section id="gallery">
+                <h2>My Gallery</h2>
 
-                <div class="kartu">
-                    <h3>Reading</h3>
-                    <p>I like reading books because it's so interesting for me.</p>
-                </div>
-
-                <div class="kartu">
-                    <h3>Dancing</h3>
-                    <p>I love dancing because I can express myself through movement.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="gallery">
-            <h2>My Gallery</h2>
-
-            <div class="galeri">
-                <img src="foto2.jpg" alt="Foto 2">
-                <img src="foto3.jpg" alt="Foto 3">
-                <img src="foto4.jpg" alt="Foto 4">
-                <img src="foto5.jpg" alt="Foto 5">
-            </div>
-        </section>
-
-        <section id="schedule">
-            <h2>My Daily Schedule</h2>
-
-            <table>
-                <tr>
-                    <th>Time</th>
-                    <th>Activity</th>
-                </tr>
-            </table>
-        </section>
-
-        <section id="contact">
-            <h2>Contact Me</h2>
-
-            <form>
-                <div class="baris">
-                    <label for="nama">Nama</label>
-                    <input type="text" id="nama"
-                    placeholder="Masukkan nama">
-                </div>
-
-                <div class="isian">
-                    <label for="email">Email</label>
-                    <input type="email" id="email"
-                    placeholder="Masukkan email">
+                <div class="galeri">
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1613299469663-2cb086370e64?w=600&q=70&auto=format&fit=crop" alt="Listening to music with headphones" onerror="this.remove()">
+                        <figcaption>🎧 Listening to Music</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1763567712690-8a7a7f9e373b?w=600&q=70&auto=format&fit=crop" alt="Singing into a microphone" onerror="this.remove()">
+                        <figcaption>🎤 Singing</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1658893804494-b5c43a641c55?w=600&q=70&auto=format&fit=crop" alt="Reading a book" onerror="this.remove()">
+                        <figcaption>📚 Reading</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1679048000401-7883a87f62a4?w=600&q=70&auto=format&fit=crop" alt="Dancing ballet" onerror="this.remove()">
+                        <figcaption>💃 Dancing</figcaption>
+                    </figure>
                 </div>
 
-                <label for="pesan">Message</label>
-                <textarea id="pesan"
-                placeholder="Masukkan pesan"></textarea>
+                <p class="kredit">Photos from Unsplash by Katie Gerrard, Ricardo IV Tamayo, Meg Jenson, and Petr Ruzicka.</p>
+            </section>
 
-                <button type="submit">Submit</button>
-            </form>
-        </section>
+            <section id="schedule">
+                <h2>My Daily Schedule</h2>
+
+                <div class="tabel-wadah">
+                    <table>
+                        <tr>
+                            <th>Time</th>
+                            <th>Activity</th>
+                        </tr>
+                        <tr>
+                            <td>05.30</td>
+                            <td>Wake up, pray, and get ready</td>
+                        </tr>
+                        <tr>
+                            <td>06.00</td>
+                            <td>Have breakfast</td>
+                        </tr>
+                        <tr>
+                            <td>06.30</td>
+                            <td>Go to school</td>
+                        </tr>
+                        <tr>
+                            <td>07.00 - 14.30</td>
+                            <td>Study at school</td>
+                        </tr>
+                        <tr>
+                            <td>15.00</td>
+                            <td>Have lunch and take a rest</td>
+                        </tr>
+                        <tr>
+                            <td>16.00</td>
+                            <td>Practice dancing or singing</td>
+                        </tr>
+                        <tr>
+                            <td>18.00</td>
+                            <td>Have dinner with my family</td>
+                        </tr>
+                        <tr>
+                            <td>19.00</td>
+                            <td>Do my homework and study</td>
+                        </tr>
+                        <tr>
+                            <td>20.30</td>
+                            <td>Read a book or listen to music</td>
+                        </tr>
+                        <tr>
+                            <td>21.30</td>
+                            <td>Go to sleep</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Me</h2>
+
+                <form>
+                    <div class="baris">
+                        <div class="isian">
+                            <label for="nama">Name</label>
+                            <input type="text" id="nama" placeholder="Enter your name">
+                        </div>
+
+                        <div class="isian">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Enter your email">
+                        </div>
+                    </div>
+
+                    <label for="pesan">Message</label>
+                    <textarea id="pesan" placeholder="Write your message"></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+
+        </main>
 
         <footer id="penutup">
             <p>Thank you for visiting my website!</p>
-            <p>2026 About Me Website</p>
+            <p>&copy; 2026 About Me Website - Emmanuela Oceania</p>
         </footer>
 
-        
     </body>
 </html>
